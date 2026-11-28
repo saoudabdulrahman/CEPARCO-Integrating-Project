@@ -18,10 +18,12 @@ def main():
                            capture_output=True, text=True)
         result = r.stdout
         assert 'PASS: all full-output and kernel-output equality checks.' in result, result
-        assert result.count('CSV_FULL,') == 4, result
+        assert result.count('CSV_FULL,') == 5, result
         assert result.count('CSV_KERNEL,') == 3, result
         assert 'Planar C: 1092 bytes' in result, result  # 13*7*12
-        assert 'Planar NASM AVX2: 1183 bytes' in result, result  # 13*7*13
+        assert 'Planar NASM AVX2: 1183 bytes' in result, result
+        assert 'Direct Packed-BMP NASM AVX2: 0 bytes' in result, result
+        assert 'Direct Packed-BMP NASM AVX2' in result, result  # 13*7*13
     print('PASS: benchmark CLI, 30-run measurements, equality checks, and memory report.')
     return 0
 
