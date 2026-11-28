@@ -190,6 +190,35 @@ int grayscale_planar_avx2(const BMP *bmp, unsigned char *output)
     return 1;
 }
 
+
+/* Complete packed-BGR -> packed-BGR grayscale conversion without image-sized scratch.
+   Rows are processed separately so padding and orientation are preserved. */
+int grayscale_packed_avx2(const BMP *bmp, unsigned char *output)
+{
+    int y, x;
+    const int vector_width = bmp->width & ~7;
+    for (y = 0; y < bmp->height; y++) {
+        size_t row = bmp->pixel_offset + (size_t)y * bmp->row_stride;
+        if (vector_width != 0) {
+            packed_gray_kernel(bmp->data + row, output + row,
+                               (size_t)vector_width);
+        }
+        NO_AUTO_VECTOR
+        for (x = vector_width; x < bmp->width; x++) {
+            size_t p = row + (size_t)x * 3;
+            float blue = (float)bmp->data[p];
+            float green = (float)bmp->data[p + 1];
+            float red = (float)bmp->data[p + 2];
+            float value = (0.299f * red + 0.587f * green) + 0.114f * blue;
+            unsigned char gray = grayscale_byte(value);
+            output[p] = gray;
+            output[p + 1] = gray;
+            output[p + 2] = gray;
+        }
+    }
+    return 1;
+}
+
 NOINLINE void planar_scalar_byte_kernel(const float *red, const float *green,
                                                const float *blue, unsigned char *gray,
                                                size_t count)
