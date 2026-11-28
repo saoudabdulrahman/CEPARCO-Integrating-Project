@@ -137,12 +137,12 @@ int benchmark_bmp(const char *filename, int runs)
     printf("PRIMARY: complete in-memory conversion, milliseconds\n");
     printf("Includes packed input -> complete 24-bit BGR output, copy + conversion + scratch allocations.\n");
     printf("Disk I/O and benchmark buffer allocations excluded.\n");
-    printf("%-24s %14s %14s %12s\n", "Mode", "Mean(ms)", "Median(ms)", "Speedup");
+    printf("%-29s %14s %14s %12s\n", "Mode", "Mean(ms)", "Median(ms)", "Speedup");
     for (mode = 0; mode < FULL_MODES; mode++)
         summarize(full_samples[mode], runs, &mean[mode], &median[mode],
                   &sd[mode], &minv[mode], &maxv[mode]);
     for (mode = 0; mode < FULL_MODES; mode++)
-        printf("%-24s %14.6f %14.6f %11.3fx\n", full_names[mode],
+        printf("%-29s %14.6f %14.6f %11.3fx\n", full_names[mode],
                mean[mode], median[mode], mean[mode] ? mean[0] / mean[mode] : 0.0);
 
     
