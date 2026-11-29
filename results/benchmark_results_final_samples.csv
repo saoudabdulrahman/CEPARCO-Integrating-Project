@@ -1,0 +1,901 @@
+width,height,pixels,comparison,implementation,iteration,time_ms
+640,480,307200,complete_in_memory,Sequential C,1,6.098399997
+640,480,307200,complete_in_memory,Sequential C,2,6.330199998
+640,480,307200,complete_in_memory,Sequential C,3,6.529900002
+640,480,307200,complete_in_memory,Sequential C,4,6.388000002
+640,480,307200,complete_in_memory,Sequential C,5,6.382399999
+640,480,307200,complete_in_memory,Sequential C,6,6.368499999
+640,480,307200,complete_in_memory,Sequential C,7,6.386000001
+640,480,307200,complete_in_memory,Sequential C,8,6.378700000
+640,480,307200,complete_in_memory,Sequential C,9,6.419600002
+640,480,307200,complete_in_memory,Sequential C,10,6.408100002
+640,480,307200,complete_in_memory,Sequential C,11,6.322699999
+640,480,307200,complete_in_memory,Sequential C,12,6.340300002
+640,480,307200,complete_in_memory,Sequential C,13,6.333700003
+640,480,307200,complete_in_memory,Sequential C,14,6.242800002
+640,480,307200,complete_in_memory,Sequential C,15,6.564200001
+640,480,307200,complete_in_memory,Sequential C,16,6.873300001
+640,480,307200,complete_in_memory,Sequential C,17,6.344200003
+640,480,307200,complete_in_memory,Sequential C,18,6.415100001
+640,480,307200,complete_in_memory,Sequential C,19,5.965900000
+640,480,307200,complete_in_memory,Sequential C,20,6.552499999
+640,480,307200,complete_in_memory,Sequential C,21,6.918200001
+640,480,307200,complete_in_memory,Sequential C,22,6.389599999
+640,480,307200,complete_in_memory,Sequential C,23,6.395800003
+640,480,307200,complete_in_memory,Sequential C,24,6.475200000
+640,480,307200,complete_in_memory,Sequential C,25,6.374000001
+640,480,307200,complete_in_memory,Sequential C,26,6.420400001
+640,480,307200,complete_in_memory,Sequential C,27,6.490899999
+640,480,307200,complete_in_memory,Sequential C,28,6.503699999
+640,480,307200,complete_in_memory,Sequential C,29,6.406199998
+640,480,307200,complete_in_memory,Sequential C,30,6.783499997
+640,480,307200,complete_in_memory,Planar C,1,7.628299998
+640,480,307200,complete_in_memory,Planar C,2,7.408400001
+640,480,307200,complete_in_memory,Planar C,3,7.315299998
+640,480,307200,complete_in_memory,Planar C,4,7.228100003
+640,480,307200,complete_in_memory,Planar C,5,7.306000000
+640,480,307200,complete_in_memory,Planar C,6,7.354800000
+640,480,307200,complete_in_memory,Planar C,7,7.343699999
+640,480,307200,complete_in_memory,Planar C,8,8.696600002
+640,480,307200,complete_in_memory,Planar C,9,8.350799999
+640,480,307200,complete_in_memory,Planar C,10,7.381000003
+640,480,307200,complete_in_memory,Planar C,11,7.256199999
+640,480,307200,complete_in_memory,Planar C,12,7.262899999
+640,480,307200,complete_in_memory,Planar C,13,7.216700000
+640,480,307200,complete_in_memory,Planar C,14,7.476200000
+640,480,307200,complete_in_memory,Planar C,15,8.109899998
+640,480,307200,complete_in_memory,Planar C,16,9.394199998
+640,480,307200,complete_in_memory,Planar C,17,9.023700000
+640,480,307200,complete_in_memory,Planar C,18,7.632099998
+640,480,307200,complete_in_memory,Planar C,19,7.932099998
+640,480,307200,complete_in_memory,Planar C,20,9.715100001
+640,480,307200,complete_in_memory,Planar C,21,8.132100000
+640,480,307200,complete_in_memory,Planar C,22,8.401899999
+640,480,307200,complete_in_memory,Planar C,23,7.726500000
+640,480,307200,complete_in_memory,Planar C,24,7.095099998
+640,480,307200,complete_in_memory,Planar C,25,7.209200001
+640,480,307200,complete_in_memory,Planar C,26,8.858800000
+640,480,307200,complete_in_memory,Planar C,27,7.950799998
+640,480,307200,complete_in_memory,Planar C,28,8.129099999
+640,480,307200,complete_in_memory,Planar C,29,7.343300000
+640,480,307200,complete_in_memory,Planar C,30,7.380400002
+640,480,307200,complete_in_memory,Planar NASM AVX2,1,2.319700001
+640,480,307200,complete_in_memory,Planar NASM AVX2,2,3.377400000
+640,480,307200,complete_in_memory,Planar NASM AVX2,3,2.356699999
+640,480,307200,complete_in_memory,Planar NASM AVX2,4,2.259299999
+640,480,307200,complete_in_memory,Planar NASM AVX2,5,2.299899999
+640,480,307200,complete_in_memory,Planar NASM AVX2,6,2.134200000
+640,480,307200,complete_in_memory,Planar NASM AVX2,7,2.283999998
+640,480,307200,complete_in_memory,Planar NASM AVX2,8,2.630299998
+640,480,307200,complete_in_memory,Planar NASM AVX2,9,2.297900002
+640,480,307200,complete_in_memory,Planar NASM AVX2,10,2.172299999
+640,480,307200,complete_in_memory,Planar NASM AVX2,11,2.285900002
+640,480,307200,complete_in_memory,Planar NASM AVX2,12,2.284300001
+640,480,307200,complete_in_memory,Planar NASM AVX2,13,2.269600001
+640,480,307200,complete_in_memory,Planar NASM AVX2,14,2.166300001
+640,480,307200,complete_in_memory,Planar NASM AVX2,15,2.422100002
+640,480,307200,complete_in_memory,Planar NASM AVX2,16,3.194299999
+640,480,307200,complete_in_memory,Planar NASM AVX2,17,2.398100001
+640,480,307200,complete_in_memory,Planar NASM AVX2,18,3.442699999
+640,480,307200,complete_in_memory,Planar NASM AVX2,19,3.436699997
+640,480,307200,complete_in_memory,Planar NASM AVX2,20,2.677000000
+640,480,307200,complete_in_memory,Planar NASM AVX2,21,2.427400002
+640,480,307200,complete_in_memory,Planar NASM AVX2,22,2.323799999
+640,480,307200,complete_in_memory,Planar NASM AVX2,23,2.352700001
+640,480,307200,complete_in_memory,Planar NASM AVX2,24,2.383300001
+640,480,307200,complete_in_memory,Planar NASM AVX2,25,2.908899998
+640,480,307200,complete_in_memory,Planar NASM AVX2,26,2.231499999
+640,480,307200,complete_in_memory,Planar NASM AVX2,27,2.331300002
+640,480,307200,complete_in_memory,Planar NASM AVX2,28,2.289600001
+640,480,307200,complete_in_memory,Planar NASM AVX2,29,3.496700003
+640,480,307200,complete_in_memory,Planar NASM AVX2,30,2.800200000
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,1,0.267600000
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,2,0.365500000
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,3,0.359099999
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,4,0.279000000
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,5,0.272099998
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,6,0.240900001
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,7,0.265900002
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,8,0.547199998
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,9,0.352700001
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,10,0.270599998
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,11,0.404099999
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,12,0.289599997
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,13,0.277899999
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,14,0.241700000
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,15,0.258599997
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,16,0.345599998
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,17,0.252500002
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,18,0.374399999
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,19,0.349200000
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,20,0.399700002
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,21,0.302900000
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,22,0.259900000
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,23,0.383899998
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,24,0.365799999
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,25,0.443400000
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,26,0.264400001
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,27,0.376699998
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,28,0.356099998
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,29,0.408700002
+640,480,307200,complete_in_memory,Direct Packed-BMP NASM AVX2,30,0.241400001
+640,480,307200,kernel_only_prepared,Planar scalar C,1,5.367599999
+640,480,307200,kernel_only_prepared,Planar scalar C,2,5.419100002
+640,480,307200,kernel_only_prepared,Planar scalar C,3,5.363299999
+640,480,307200,kernel_only_prepared,Planar scalar C,4,5.378200000
+640,480,307200,kernel_only_prepared,Planar scalar C,5,5.752900001
+640,480,307200,kernel_only_prepared,Planar scalar C,6,5.379299997
+640,480,307200,kernel_only_prepared,Planar scalar C,7,5.312599998
+640,480,307200,kernel_only_prepared,Planar scalar C,8,5.151700003
+640,480,307200,kernel_only_prepared,Planar scalar C,9,5.359000002
+640,480,307200,kernel_only_prepared,Planar scalar C,10,5.329599997
+640,480,307200,kernel_only_prepared,Planar scalar C,11,5.747600000
+640,480,307200,kernel_only_prepared,Planar scalar C,12,5.356800000
+640,480,307200,kernel_only_prepared,Planar scalar C,13,5.256000000
+640,480,307200,kernel_only_prepared,Planar scalar C,14,5.821600000
+640,480,307200,kernel_only_prepared,Planar scalar C,15,4.879500000
+640,480,307200,kernel_only_prepared,Planar scalar C,16,4.851499998
+640,480,307200,kernel_only_prepared,Planar scalar C,17,5.658800001
+640,480,307200,kernel_only_prepared,Planar scalar C,18,5.375099998
+640,480,307200,kernel_only_prepared,Planar scalar C,19,5.373699998
+640,480,307200,kernel_only_prepared,Planar scalar C,20,6.383400003
+640,480,307200,kernel_only_prepared,Planar scalar C,21,5.366599999
+640,480,307200,kernel_only_prepared,Planar scalar C,22,5.347599999
+640,480,307200,kernel_only_prepared,Planar scalar C,23,5.611500001
+640,480,307200,kernel_only_prepared,Planar scalar C,24,5.351699998
+640,480,307200,kernel_only_prepared,Planar scalar C,25,5.363000000
+640,480,307200,kernel_only_prepared,Planar scalar C,26,5.485099999
+640,480,307200,kernel_only_prepared,Planar scalar C,27,5.250300001
+640,480,307200,kernel_only_prepared,Planar scalar C,28,5.364400000
+640,480,307200,kernel_only_prepared,Planar scalar C,29,5.533100000
+640,480,307200,kernel_only_prepared,Planar scalar C,30,5.368900001
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,1,0.075000000
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,2,0.131600002
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,3,0.078500001
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,4,0.105700001
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,5,0.108100001
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,6,0.077900000
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,7,0.075700002
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,8,0.112999998
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,9,0.077600002
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,10,0.076100001
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,11,0.074899999
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,12,0.078599998
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,13,0.074899999
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,14,0.187200003
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,15,0.151799999
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,16,0.113400001
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,17,0.111900001
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,18,0.087799999
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,19,0.077400000
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,20,0.099900000
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,21,0.076699998
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,22,0.077000001
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,23,0.076400000
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,24,0.074899999
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,25,0.075000000
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,26,0.094899999
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,27,0.075700002
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,28,0.077200002
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,29,0.074799998
+640,480,307200,kernel_only_prepared,Planar NASM AVX2 + tail,30,0.075699998
+1280,720,921600,complete_in_memory,Sequential C,1,19.980000001
+1280,720,921600,complete_in_memory,Sequential C,2,19.303100002
+1280,720,921600,complete_in_memory,Sequential C,3,20.812100000
+1280,720,921600,complete_in_memory,Sequential C,4,20.038200000
+1280,720,921600,complete_in_memory,Sequential C,5,19.327599999
+1280,720,921600,complete_in_memory,Sequential C,6,19.274099999
+1280,720,921600,complete_in_memory,Sequential C,7,19.366900000
+1280,720,921600,complete_in_memory,Sequential C,8,19.471700001
+1280,720,921600,complete_in_memory,Sequential C,9,20.052500000
+1280,720,921600,complete_in_memory,Sequential C,10,19.718600000
+1280,720,921600,complete_in_memory,Sequential C,11,20.855800001
+1280,720,921600,complete_in_memory,Sequential C,12,20.329699997
+1280,720,921600,complete_in_memory,Sequential C,13,19.845899998
+1280,720,921600,complete_in_memory,Sequential C,14,19.464900000
+1280,720,921600,complete_in_memory,Sequential C,15,18.522999999
+1280,720,921600,complete_in_memory,Sequential C,16,20.450799999
+1280,720,921600,complete_in_memory,Sequential C,17,19.653300002
+1280,720,921600,complete_in_memory,Sequential C,18,20.970200003
+1280,720,921600,complete_in_memory,Sequential C,19,20.192600001
+1280,720,921600,complete_in_memory,Sequential C,20,19.671900001
+1280,720,921600,complete_in_memory,Sequential C,21,20.200200001
+1280,720,921600,complete_in_memory,Sequential C,22,20.461099997
+1280,720,921600,complete_in_memory,Sequential C,23,19.960900001
+1280,720,921600,complete_in_memory,Sequential C,24,19.541100002
+1280,720,921600,complete_in_memory,Sequential C,25,19.241600003
+1280,720,921600,complete_in_memory,Sequential C,26,19.847299998
+1280,720,921600,complete_in_memory,Sequential C,27,19.646700002
+1280,720,921600,complete_in_memory,Sequential C,28,19.283999998
+1280,720,921600,complete_in_memory,Sequential C,29,19.702300000
+1280,720,921600,complete_in_memory,Sequential C,30,19.432500001
+1280,720,921600,complete_in_memory,Planar C,1,22.289699999
+1280,720,921600,complete_in_memory,Planar C,2,23.757600000
+1280,720,921600,complete_in_memory,Planar C,3,23.950999999
+1280,720,921600,complete_in_memory,Planar C,4,22.104399999
+1280,720,921600,complete_in_memory,Planar C,5,22.626599999
+1280,720,921600,complete_in_memory,Planar C,6,22.395699998
+1280,720,921600,complete_in_memory,Planar C,7,22.347400001
+1280,720,921600,complete_in_memory,Planar C,8,22.125100000
+1280,720,921600,complete_in_memory,Planar C,9,22.873099999
+1280,720,921600,complete_in_memory,Planar C,10,23.727199998
+1280,720,921600,complete_in_memory,Planar C,11,22.418400000
+1280,720,921600,complete_in_memory,Planar C,12,24.022900001
+1280,720,921600,complete_in_memory,Planar C,13,24.165100000
+1280,720,921600,complete_in_memory,Planar C,14,23.107399997
+1280,720,921600,complete_in_memory,Planar C,15,23.395900000
+1280,720,921600,complete_in_memory,Planar C,16,22.567100001
+1280,720,921600,complete_in_memory,Planar C,17,22.158600001
+1280,720,921600,complete_in_memory,Planar C,18,23.480600001
+1280,720,921600,complete_in_memory,Planar C,19,22.652299998
+1280,720,921600,complete_in_memory,Planar C,20,23.017400003
+1280,720,921600,complete_in_memory,Planar C,21,24.724600000
+1280,720,921600,complete_in_memory,Planar C,22,24.089000002
+1280,720,921600,complete_in_memory,Planar C,23,22.483500001
+1280,720,921600,complete_in_memory,Planar C,24,22.642699998
+1280,720,921600,complete_in_memory,Planar C,25,22.991200000
+1280,720,921600,complete_in_memory,Planar C,26,22.208399998
+1280,720,921600,complete_in_memory,Planar C,27,22.965600001
+1280,720,921600,complete_in_memory,Planar C,28,22.034800000
+1280,720,921600,complete_in_memory,Planar C,29,22.178499999
+1280,720,921600,complete_in_memory,Planar C,30,21.271300000
+1280,720,921600,complete_in_memory,Planar NASM AVX2,1,7.902000001
+1280,720,921600,complete_in_memory,Planar NASM AVX2,2,8.628099997
+1280,720,921600,complete_in_memory,Planar NASM AVX2,3,9.113299999
+1280,720,921600,complete_in_memory,Planar NASM AVX2,4,8.401899999
+1280,720,921600,complete_in_memory,Planar NASM AVX2,5,7.868400000
+1280,720,921600,complete_in_memory,Planar NASM AVX2,6,7.445600000
+1280,720,921600,complete_in_memory,Planar NASM AVX2,7,8.599200002
+1280,720,921600,complete_in_memory,Planar NASM AVX2,8,9.010700000
+1280,720,921600,complete_in_memory,Planar NASM AVX2,9,8.432099999
+1280,720,921600,complete_in_memory,Planar NASM AVX2,10,8.175700001
+1280,720,921600,complete_in_memory,Planar NASM AVX2,11,10.274000000
+1280,720,921600,complete_in_memory,Planar NASM AVX2,12,11.705800000
+1280,720,921600,complete_in_memory,Planar NASM AVX2,13,8.089800001
+1280,720,921600,complete_in_memory,Planar NASM AVX2,14,8.762699999
+1280,720,921600,complete_in_memory,Planar NASM AVX2,15,8.976400000
+1280,720,921600,complete_in_memory,Planar NASM AVX2,16,8.042499998
+1280,720,921600,complete_in_memory,Planar NASM AVX2,17,8.062400000
+1280,720,921600,complete_in_memory,Planar NASM AVX2,18,7.516899997
+1280,720,921600,complete_in_memory,Planar NASM AVX2,19,8.008100001
+1280,720,921600,complete_in_memory,Planar NASM AVX2,20,7.930100001
+1280,720,921600,complete_in_memory,Planar NASM AVX2,21,7.955000001
+1280,720,921600,complete_in_memory,Planar NASM AVX2,22,8.167500000
+1280,720,921600,complete_in_memory,Planar NASM AVX2,23,8.825199999
+1280,720,921600,complete_in_memory,Planar NASM AVX2,24,7.000699999
+1280,720,921600,complete_in_memory,Planar NASM AVX2,25,6.838499998
+1280,720,921600,complete_in_memory,Planar NASM AVX2,26,5.941199997
+1280,720,921600,complete_in_memory,Planar NASM AVX2,27,9.442399998
+1280,720,921600,complete_in_memory,Planar NASM AVX2,28,7.377999998
+1280,720,921600,complete_in_memory,Planar NASM AVX2,29,7.696100001
+1280,720,921600,complete_in_memory,Planar NASM AVX2,30,5.859499997
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,1,1.142399997
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,2,1.118400000
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,3,1.133600003
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,4,1.131699999
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,5,1.191400002
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,6,1.050499999
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,7,1.155099999
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,8,1.069800001
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,9,1.142699999
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,10,1.331100000
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,11,1.073299998
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,12,1.195400000
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,13,1.674499999
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,14,1.146400002
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,15,1.894099998
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,16,1.066400000
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,17,1.260899997
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,18,1.034999998
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,19,1.116799998
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,20,0.902700001
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,21,0.928999998
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,22,1.080700000
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,23,1.072299998
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,24,0.769700000
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,25,0.844800001
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,26,0.801300001
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,27,0.737099999
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,28,0.743299999
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,29,0.825800002
+1280,720,921600,complete_in_memory,Direct Packed-BMP NASM AVX2,30,0.751300002
+1280,720,921600,kernel_only_prepared,Planar scalar C,1,16.477499998
+1280,720,921600,kernel_only_prepared,Planar scalar C,2,16.232700000
+1280,720,921600,kernel_only_prepared,Planar scalar C,3,17.497900000
+1280,720,921600,kernel_only_prepared,Planar scalar C,4,16.210300000
+1280,720,921600,kernel_only_prepared,Planar scalar C,5,16.090200003
+1280,720,921600,kernel_only_prepared,Planar scalar C,6,16.236300002
+1280,720,921600,kernel_only_prepared,Planar scalar C,7,16.167000002
+1280,720,921600,kernel_only_prepared,Planar scalar C,8,16.904900000
+1280,720,921600,kernel_only_prepared,Planar scalar C,9,15.902100000
+1280,720,921600,kernel_only_prepared,Planar scalar C,10,16.525300001
+1280,720,921600,kernel_only_prepared,Planar scalar C,11,17.336299999
+1280,720,921600,kernel_only_prepared,Planar scalar C,12,15.945700001
+1280,720,921600,kernel_only_prepared,Planar scalar C,13,16.493700001
+1280,720,921600,kernel_only_prepared,Planar scalar C,14,16.355199998
+1280,720,921600,kernel_only_prepared,Planar scalar C,15,16.309399998
+1280,720,921600,kernel_only_prepared,Planar scalar C,16,17.084700001
+1280,720,921600,kernel_only_prepared,Planar scalar C,17,16.084699997
+1280,720,921600,kernel_only_prepared,Planar scalar C,18,17.103899998
+1280,720,921600,kernel_only_prepared,Planar scalar C,19,16.348400000
+1280,720,921600,kernel_only_prepared,Planar scalar C,20,16.703800000
+1280,720,921600,kernel_only_prepared,Planar scalar C,21,17.131500001
+1280,720,921600,kernel_only_prepared,Planar scalar C,22,16.888799997
+1280,720,921600,kernel_only_prepared,Planar scalar C,23,16.785099997
+1280,720,921600,kernel_only_prepared,Planar scalar C,24,16.940900001
+1280,720,921600,kernel_only_prepared,Planar scalar C,25,16.574000001
+1280,720,921600,kernel_only_prepared,Planar scalar C,26,16.063600000
+1280,720,921600,kernel_only_prepared,Planar scalar C,27,16.511800000
+1280,720,921600,kernel_only_prepared,Planar scalar C,28,16.024699999
+1280,720,921600,kernel_only_prepared,Planar scalar C,29,17.911999999
+1280,720,921600,kernel_only_prepared,Planar scalar C,30,16.144900001
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,1,0.310500000
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,2,0.366000000
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,3,0.354899999
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,4,0.387500000
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,5,0.300100000
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,6,0.406400002
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,7,0.320600000
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,8,0.619200000
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,9,0.462600001
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,10,0.382900002
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,11,0.309700001
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,12,0.388600001
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,13,0.299600000
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,14,0.372899998
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,15,0.304100002
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,16,0.376100001
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,17,0.307200004
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,18,0.371300001
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,19,0.434699999
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,20,0.416600000
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,21,0.307499999
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,22,0.358199999
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,23,0.285800001
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,24,0.374199997
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,25,0.484799999
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,26,0.394100000
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,27,0.519300000
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,28,0.525900003
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,29,0.666799999
+1280,720,921600,kernel_only_prepared,Planar NASM AVX2 + tail,30,0.420600001
+1920,1080,2073600,complete_in_memory,Sequential C,1,43.123899999
+1920,1080,2073600,complete_in_memory,Sequential C,2,44.152499999
+1920,1080,2073600,complete_in_memory,Sequential C,3,44.105800000
+1920,1080,2073600,complete_in_memory,Sequential C,4,43.911099998
+1920,1080,2073600,complete_in_memory,Sequential C,5,44.061900000
+1920,1080,2073600,complete_in_memory,Sequential C,6,45.815800000
+1920,1080,2073600,complete_in_memory,Sequential C,7,43.918500000
+1920,1080,2073600,complete_in_memory,Sequential C,8,44.640600001
+1920,1080,2073600,complete_in_memory,Sequential C,9,45.217499999
+1920,1080,2073600,complete_in_memory,Sequential C,10,44.330299999
+1920,1080,2073600,complete_in_memory,Sequential C,11,45.345999999
+1920,1080,2073600,complete_in_memory,Sequential C,12,45.634299997
+1920,1080,2073600,complete_in_memory,Sequential C,13,43.038299998
+1920,1080,2073600,complete_in_memory,Sequential C,14,43.215199999
+1920,1080,2073600,complete_in_memory,Sequential C,15,43.727400000
+1920,1080,2073600,complete_in_memory,Sequential C,16,43.539900002
+1920,1080,2073600,complete_in_memory,Sequential C,17,44.133700001
+1920,1080,2073600,complete_in_memory,Sequential C,18,43.630500000
+1920,1080,2073600,complete_in_memory,Sequential C,19,45.169800000
+1920,1080,2073600,complete_in_memory,Sequential C,20,45.921000001
+1920,1080,2073600,complete_in_memory,Sequential C,21,43.587100001
+1920,1080,2073600,complete_in_memory,Sequential C,22,44.613000002
+1920,1080,2073600,complete_in_memory,Sequential C,23,44.881400001
+1920,1080,2073600,complete_in_memory,Sequential C,24,44.496800001
+1920,1080,2073600,complete_in_memory,Sequential C,25,44.749700002
+1920,1080,2073600,complete_in_memory,Sequential C,26,43.714199997
+1920,1080,2073600,complete_in_memory,Sequential C,27,44.862700001
+1920,1080,2073600,complete_in_memory,Sequential C,28,45.858800000
+1920,1080,2073600,complete_in_memory,Sequential C,29,43.553800002
+1920,1080,2073600,complete_in_memory,Sequential C,30,45.926299998
+1920,1080,2073600,complete_in_memory,Planar C,1,50.194899999
+1920,1080,2073600,complete_in_memory,Planar C,2,48.387400002
+1920,1080,2073600,complete_in_memory,Planar C,3,50.017500002
+1920,1080,2073600,complete_in_memory,Planar C,4,48.572199998
+1920,1080,2073600,complete_in_memory,Planar C,5,48.283500000
+1920,1080,2073600,complete_in_memory,Planar C,6,49.366299998
+1920,1080,2073600,complete_in_memory,Planar C,7,48.745599997
+1920,1080,2073600,complete_in_memory,Planar C,8,48.674600002
+1920,1080,2073600,complete_in_memory,Planar C,9,49.575500001
+1920,1080,2073600,complete_in_memory,Planar C,10,47.657200001
+1920,1080,2073600,complete_in_memory,Planar C,11,48.995999998
+1920,1080,2073600,complete_in_memory,Planar C,12,47.871100000
+1920,1080,2073600,complete_in_memory,Planar C,13,47.980600000
+1920,1080,2073600,complete_in_memory,Planar C,14,47.567400001
+1920,1080,2073600,complete_in_memory,Planar C,15,52.020200001
+1920,1080,2073600,complete_in_memory,Planar C,16,48.712000000
+1920,1080,2073600,complete_in_memory,Planar C,17,48.964599999
+1920,1080,2073600,complete_in_memory,Planar C,18,49.292500000
+1920,1080,2073600,complete_in_memory,Planar C,19,50.723700002
+1920,1080,2073600,complete_in_memory,Planar C,20,50.197100001
+1920,1080,2073600,complete_in_memory,Planar C,21,49.464199998
+1920,1080,2073600,complete_in_memory,Planar C,22,49.008700000
+1920,1080,2073600,complete_in_memory,Planar C,23,49.716499998
+1920,1080,2073600,complete_in_memory,Planar C,24,49.213500002
+1920,1080,2073600,complete_in_memory,Planar C,25,50.489100002
+1920,1080,2073600,complete_in_memory,Planar C,26,49.011399999
+1920,1080,2073600,complete_in_memory,Planar C,27,49.359400000
+1920,1080,2073600,complete_in_memory,Planar C,28,48.831900000
+1920,1080,2073600,complete_in_memory,Planar C,29,49.337500001
+1920,1080,2073600,complete_in_memory,Planar C,30,48.989999999
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,1,14.461799998
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,2,15.042999999
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,3,16.896400000
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,4,15.045500000
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,5,13.849200001
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,6,14.757599998
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,7,14.088500000
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,8,15.272500001
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,9,18.580699998
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,10,14.143900000
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,11,14.664599999
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,12,14.944200000
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,13,13.791100002
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,14,14.053899999
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,15,15.188599999
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,16,15.199800000
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,17,14.904199998
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,18,14.172200001
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,19,14.940199999
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,20,14.513599999
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,21,14.262099998
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,22,14.773399998
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,23,15.154500001
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,24,14.726000001
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,25,14.717300000
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,26,14.535500002
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,27,15.609999999
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,28,15.160199997
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,29,14.912800001
+1920,1080,2073600,complete_in_memory,Planar NASM AVX2,30,15.070699999
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,1,1.820400001
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,2,1.675600000
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,3,2.332200002
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,4,1.700500001
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,5,2.046700003
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,6,1.742999997
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,7,1.689100001
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,8,1.706200001
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,9,2.340699997
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,10,1.801099999
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,11,1.966200001
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,12,2.176700000
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,13,1.953700001
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,14,1.846799998
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,15,1.876000002
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,16,1.816100001
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,17,1.810599999
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,18,2.284800001
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,19,1.704399998
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,20,2.551500002
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,21,2.729200001
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,22,1.658699999
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,23,1.666799999
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,24,1.795000000
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,25,1.801300001
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,26,1.735400001
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,27,1.983700000
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,28,1.718000000
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,29,1.977599997
+1920,1080,2073600,complete_in_memory,Direct Packed-BMP NASM AVX2,30,2.369900001
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,1,37.467900002
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,2,36.054900000
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,3,37.139399999
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,4,35.956500000
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,5,36.650399998
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,6,36.176599999
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,7,36.362300001
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,8,37.822700000
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,9,36.303499997
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,10,36.296099999
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,11,36.258500000
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,12,36.307900002
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,13,36.287999999
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,14,36.231900001
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,15,36.873100002
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,16,37.855300001
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,17,37.953499999
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,18,36.949400001
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,19,37.413300000
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,20,37.667799999
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,21,36.989499997
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,22,36.633899999
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,23,37.664100000
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,24,36.644299998
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,25,38.317600000
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,26,38.586799998
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,27,38.303500001
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,28,38.178299998
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,29,35.906599998
+1920,1080,2073600,kernel_only_prepared,Planar scalar C,30,36.144599999
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,1,0.858500000
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,2,0.946600001
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,3,0.948700002
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,4,0.970999998
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,5,0.837000000
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,6,1.365100001
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,7,0.965799998
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,8,0.940999998
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,9,0.919599999
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,10,0.969599998
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,11,0.951599999
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,12,0.945500000
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,13,0.925799999
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,14,0.954499999
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,15,0.914199998
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,16,0.988500000
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,17,0.923700001
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,18,0.939399997
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,19,0.921700001
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,20,1.449399999
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,21,1.023300003
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,22,0.960199999
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,23,0.831900001
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,24,1.017700000
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,25,1.161199998
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,26,0.946500000
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,27,1.282300000
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,28,1.028999999
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,29,1.026399997
+1920,1080,2073600,kernel_only_prepared,Planar NASM AVX2 + tail,30,1.140900000
+3840,2160,8294400,complete_in_memory,Sequential C,1,181.095899999
+3840,2160,8294400,complete_in_memory,Sequential C,2,179.244300001
+3840,2160,8294400,complete_in_memory,Sequential C,3,174.914800002
+3840,2160,8294400,complete_in_memory,Sequential C,4,177.566300001
+3840,2160,8294400,complete_in_memory,Sequential C,5,174.299500002
+3840,2160,8294400,complete_in_memory,Sequential C,6,173.467299999
+3840,2160,8294400,complete_in_memory,Sequential C,7,174.976500002
+3840,2160,8294400,complete_in_memory,Sequential C,8,175.048599998
+3840,2160,8294400,complete_in_memory,Sequential C,9,175.959600001
+3840,2160,8294400,complete_in_memory,Sequential C,10,176.710399999
+3840,2160,8294400,complete_in_memory,Sequential C,11,178.630800001
+3840,2160,8294400,complete_in_memory,Sequential C,12,172.696600002
+3840,2160,8294400,complete_in_memory,Sequential C,13,175.797399999
+3840,2160,8294400,complete_in_memory,Sequential C,14,177.397600000
+3840,2160,8294400,complete_in_memory,Sequential C,15,178.267400002
+3840,2160,8294400,complete_in_memory,Sequential C,16,176.048100002
+3840,2160,8294400,complete_in_memory,Sequential C,17,176.525100000
+3840,2160,8294400,complete_in_memory,Sequential C,18,180.374800002
+3840,2160,8294400,complete_in_memory,Sequential C,19,173.957900002
+3840,2160,8294400,complete_in_memory,Sequential C,20,174.356300002
+3840,2160,8294400,complete_in_memory,Sequential C,21,175.301799998
+3840,2160,8294400,complete_in_memory,Sequential C,22,176.253099999
+3840,2160,8294400,complete_in_memory,Sequential C,23,182.299799999
+3840,2160,8294400,complete_in_memory,Sequential C,24,178.304700003
+3840,2160,8294400,complete_in_memory,Sequential C,25,181.689300000
+3840,2160,8294400,complete_in_memory,Sequential C,26,172.951199998
+3840,2160,8294400,complete_in_memory,Sequential C,27,177.863400000
+3840,2160,8294400,complete_in_memory,Sequential C,28,176.618000001
+3840,2160,8294400,complete_in_memory,Sequential C,29,175.073200000
+3840,2160,8294400,complete_in_memory,Sequential C,30,176.716500002
+3840,2160,8294400,complete_in_memory,Planar C,1,194.872799999
+3840,2160,8294400,complete_in_memory,Planar C,2,191.154500000
+3840,2160,8294400,complete_in_memory,Planar C,3,196.622900003
+3840,2160,8294400,complete_in_memory,Planar C,4,200.617499999
+3840,2160,8294400,complete_in_memory,Planar C,5,191.548999999
+3840,2160,8294400,complete_in_memory,Planar C,6,198.436200000
+3840,2160,8294400,complete_in_memory,Planar C,7,195.801800000
+3840,2160,8294400,complete_in_memory,Planar C,8,192.055399999
+3840,2160,8294400,complete_in_memory,Planar C,9,203.367999999
+3840,2160,8294400,complete_in_memory,Planar C,10,190.035300002
+3840,2160,8294400,complete_in_memory,Planar C,11,193.251100001
+3840,2160,8294400,complete_in_memory,Planar C,12,193.990100001
+3840,2160,8294400,complete_in_memory,Planar C,13,190.498000000
+3840,2160,8294400,complete_in_memory,Planar C,14,192.586700003
+3840,2160,8294400,complete_in_memory,Planar C,15,198.703000002
+3840,2160,8294400,complete_in_memory,Planar C,16,195.262200003
+3840,2160,8294400,complete_in_memory,Planar C,17,194.224700001
+3840,2160,8294400,complete_in_memory,Planar C,18,191.590899998
+3840,2160,8294400,complete_in_memory,Planar C,19,195.883600001
+3840,2160,8294400,complete_in_memory,Planar C,20,194.088900000
+3840,2160,8294400,complete_in_memory,Planar C,21,191.009299997
+3840,2160,8294400,complete_in_memory,Planar C,22,194.685700000
+3840,2160,8294400,complete_in_memory,Planar C,23,196.683999999
+3840,2160,8294400,complete_in_memory,Planar C,24,191.931199999
+3840,2160,8294400,complete_in_memory,Planar C,25,196.204100001
+3840,2160,8294400,complete_in_memory,Planar C,26,191.371600002
+3840,2160,8294400,complete_in_memory,Planar C,27,193.425699999
+3840,2160,8294400,complete_in_memory,Planar C,28,193.763399999
+3840,2160,8294400,complete_in_memory,Planar C,29,196.320199997
+3840,2160,8294400,complete_in_memory,Planar C,30,197.088400000
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,1,58.458700001
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,2,66.376499999
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,3,57.522699997
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,4,64.767399999
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,5,56.574099999
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,6,55.316200000
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,7,60.290800000
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,8,60.133300001
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,9,61.543299998
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,10,56.119800003
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,11,59.523300002
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,12,59.869999997
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,13,55.440200002
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,14,57.718700002
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,15,68.983600002
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,16,60.440600002
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,17,63.497499999
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,18,58.833500003
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,19,59.395500000
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,20,60.765800001
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,21,59.219600000
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,22,59.555399999
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,23,60.117000001
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,24,59.286700001
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,25,60.261300001
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,26,61.042699999
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,27,76.584599999
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,28,61.397099998
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,29,59.900500000
+3840,2160,8294400,complete_in_memory,Planar NASM AVX2,30,59.165499999
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,1,6.888200001
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,2,8.014700001
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,3,6.808499998
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,4,7.977800000
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,5,7.785500002
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,6,7.449000001
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,7,7.409800000
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,8,6.692400002
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,9,8.339100001
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,10,6.717299999
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,11,6.771400000
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,12,7.755099999
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,13,7.108199999
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,14,6.686400000
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,15,7.346000002
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,16,7.370800002
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,17,7.034399998
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,18,6.712200000
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,19,6.975999997
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,20,8.364300000
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,21,6.745399998
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,22,7.090499999
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,23,9.902800000
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,24,6.764400001
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,25,6.740000001
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,26,6.975900000
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,27,7.032100002
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,28,6.716899999
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,29,6.845200001
+3840,2160,8294400,complete_in_memory,Direct Packed-BMP NASM AVX2,30,7.383600001
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,1,145.519499998
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,2,144.301400000
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,3,145.188999999
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,4,144.627399997
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,5,143.102499998
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,6,147.785800000
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,7,151.938900002
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,8,147.901100001
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,9,144.726199997
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,10,144.683900002
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,11,149.816699999
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,12,149.464200000
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,13,150.964400000
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,14,150.180500001
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,15,150.672500000
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,16,151.019100002
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,17,150.062900000
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,18,151.575500000
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,19,147.341500000
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,20,147.239599999
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,21,151.316399999
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,22,151.245399997
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,23,142.574399997
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,24,144.752600001
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,25,149.412999999
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,26,148.287399999
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,27,145.217300000
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,28,145.957300003
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,29,145.056500001
+3840,2160,8294400,kernel_only_prepared,Planar scalar C,30,144.400900001
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,1,4.236699999
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,2,4.670299997
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,3,4.168699998
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,4,4.355900001
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,5,4.221199997
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,6,4.180599997
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,7,4.099900001
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,8,3.983600000
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,9,4.183500001
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,10,4.020900000
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,11,4.137799999
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,12,4.016499999
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,13,4.974899999
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,14,3.976100001
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,15,4.259800000
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,16,4.368800001
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,17,4.308200001
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,18,4.292900001
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,19,4.508499998
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,20,4.205199999
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,21,4.321700002
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,22,4.165599999
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,23,4.195800000
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,24,4.216100002
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,25,4.136900003
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,26,4.066599999
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,27,4.148399999
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,28,3.989699999
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,29,4.085299999
+3840,2160,8294400,kernel_only_prepared,Planar NASM AVX2 + tail,30,4.186300001
+641,479,307039,complete_in_memory,Sequential C,1,6.386000001
+641,479,307039,complete_in_memory,Sequential C,2,6.368999999
+641,479,307039,complete_in_memory,Sequential C,3,6.410599999
+641,479,307039,complete_in_memory,Sequential C,4,5.952600000
+641,479,307039,complete_in_memory,Sequential C,5,6.414699998
+641,479,307039,complete_in_memory,Sequential C,6,6.396199999
+641,479,307039,complete_in_memory,Sequential C,7,6.408000001
+641,479,307039,complete_in_memory,Sequential C,8,6.398900001
+641,479,307039,complete_in_memory,Sequential C,9,6.425399999
+641,479,307039,complete_in_memory,Sequential C,10,6.330400003
+641,479,307039,complete_in_memory,Sequential C,11,6.392700001
+641,479,307039,complete_in_memory,Sequential C,12,6.394000000
+641,479,307039,complete_in_memory,Sequential C,13,6.429400000
+641,479,307039,complete_in_memory,Sequential C,14,6.371100000
+641,479,307039,complete_in_memory,Sequential C,15,6.818900001
+641,479,307039,complete_in_memory,Sequential C,16,6.577400000
+641,479,307039,complete_in_memory,Sequential C,17,6.418600002
+641,479,307039,complete_in_memory,Sequential C,18,6.929399999
+641,479,307039,complete_in_memory,Sequential C,19,6.448299999
+641,479,307039,complete_in_memory,Sequential C,20,6.435399999
+641,479,307039,complete_in_memory,Sequential C,21,6.388899998
+641,479,307039,complete_in_memory,Sequential C,22,6.579800000
+641,479,307039,complete_in_memory,Sequential C,23,6.580599998
+641,479,307039,complete_in_memory,Sequential C,24,6.633400000
+641,479,307039,complete_in_memory,Sequential C,25,6.403299998
+641,479,307039,complete_in_memory,Sequential C,26,7.334700000
+641,479,307039,complete_in_memory,Sequential C,27,6.915499998
+641,479,307039,complete_in_memory,Sequential C,28,7.307700002
+641,479,307039,complete_in_memory,Sequential C,29,6.005800002
+641,479,307039,complete_in_memory,Sequential C,30,6.861200000
+641,479,307039,complete_in_memory,Planar C,1,7.054199999
+641,479,307039,complete_in_memory,Planar C,2,7.130700000
+641,479,307039,complete_in_memory,Planar C,3,7.157299999
+641,479,307039,complete_in_memory,Planar C,4,7.276599998
+641,479,307039,complete_in_memory,Planar C,5,7.030400000
+641,479,307039,complete_in_memory,Planar C,6,7.041400000
+641,479,307039,complete_in_memory,Planar C,7,7.393400003
+641,479,307039,complete_in_memory,Planar C,8,7.537900001
+641,479,307039,complete_in_memory,Planar C,9,6.971499999
+641,479,307039,complete_in_memory,Planar C,10,7.090500003
+641,479,307039,complete_in_memory,Planar C,11,6.956300000
+641,479,307039,complete_in_memory,Planar C,12,7.136900000
+641,479,307039,complete_in_memory,Planar C,13,7.029800003
+641,479,307039,complete_in_memory,Planar C,14,7.181300000
+641,479,307039,complete_in_memory,Planar C,15,7.101800002
+641,479,307039,complete_in_memory,Planar C,16,6.984100000
+641,479,307039,complete_in_memory,Planar C,17,7.789799998
+641,479,307039,complete_in_memory,Planar C,18,7.133300001
+641,479,307039,complete_in_memory,Planar C,19,7.107300000
+641,479,307039,complete_in_memory,Planar C,20,7.159200002
+641,479,307039,complete_in_memory,Planar C,21,7.194500002
+641,479,307039,complete_in_memory,Planar C,22,7.147400000
+641,479,307039,complete_in_memory,Planar C,23,7.161099998
+641,479,307039,complete_in_memory,Planar C,24,7.198299998
+641,479,307039,complete_in_memory,Planar C,25,7.904999999
+641,479,307039,complete_in_memory,Planar C,26,7.125000000
+641,479,307039,complete_in_memory,Planar C,27,7.232600001
+641,479,307039,complete_in_memory,Planar C,28,7.190900000
+641,479,307039,complete_in_memory,Planar C,29,7.509300001
+641,479,307039,complete_in_memory,Planar C,30,7.271899998
+641,479,307039,complete_in_memory,Planar NASM AVX2,1,2.412999998
+641,479,307039,complete_in_memory,Planar NASM AVX2,2,2.224399999
+641,479,307039,complete_in_memory,Planar NASM AVX2,3,3.080999999
+641,479,307039,complete_in_memory,Planar NASM AVX2,4,2.101200000
+641,479,307039,complete_in_memory,Planar NASM AVX2,5,2.079999998
+641,479,307039,complete_in_memory,Planar NASM AVX2,6,1.992600002
+641,479,307039,complete_in_memory,Planar NASM AVX2,7,2.058800001
+641,479,307039,complete_in_memory,Planar NASM AVX2,8,2.198700000
+641,479,307039,complete_in_memory,Planar NASM AVX2,9,2.207400001
+641,479,307039,complete_in_memory,Planar NASM AVX2,10,1.999400003
+641,479,307039,complete_in_memory,Planar NASM AVX2,11,2.122899998
+641,479,307039,complete_in_memory,Planar NASM AVX2,12,2.041299998
+641,479,307039,complete_in_memory,Planar NASM AVX2,13,2.021000000
+641,479,307039,complete_in_memory,Planar NASM AVX2,14,2.376100001
+641,479,307039,complete_in_memory,Planar NASM AVX2,15,2.843900002
+641,479,307039,complete_in_memory,Planar NASM AVX2,16,2.298199997
+641,479,307039,complete_in_memory,Planar NASM AVX2,17,2.134300001
+641,479,307039,complete_in_memory,Planar NASM AVX2,18,2.746300001
+641,479,307039,complete_in_memory,Planar NASM AVX2,19,2.399999998
+641,479,307039,complete_in_memory,Planar NASM AVX2,20,2.132900001
+641,479,307039,complete_in_memory,Planar NASM AVX2,21,2.182500000
+641,479,307039,complete_in_memory,Planar NASM AVX2,22,2.246500000
+641,479,307039,complete_in_memory,Planar NASM AVX2,23,2.197300000
+641,479,307039,complete_in_memory,Planar NASM AVX2,24,2.199099999
+641,479,307039,complete_in_memory,Planar NASM AVX2,25,3.036499998
+641,479,307039,complete_in_memory,Planar NASM AVX2,26,2.088400001
+641,479,307039,complete_in_memory,Planar NASM AVX2,27,2.963200001
+641,479,307039,complete_in_memory,Planar NASM AVX2,28,2.932099997
+641,479,307039,complete_in_memory,Planar NASM AVX2,29,2.127799999
+641,479,307039,complete_in_memory,Planar NASM AVX2,30,2.612099997
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,1,0.269500000
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,2,0.248799999
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,3,0.263700000
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,4,0.253300001
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,5,0.260400000
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,6,0.249300003
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,7,0.264499999
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,8,0.270799999
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,9,0.257100000
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,10,0.248300003
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,11,0.270299999
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,12,0.247500000
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,13,0.247900000
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,14,0.319199997
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,15,0.462799999
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,16,0.273100002
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,17,0.270000000
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,18,0.271400000
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,19,0.270799999
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,20,0.253499999
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,21,0.251900001
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,22,0.413599999
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,23,0.252400001
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,24,0.254200000
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,25,0.253000002
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,26,0.254799997
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,27,0.266499999
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,28,0.276100000
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,29,0.281099998
+641,479,307039,complete_in_memory,Direct Packed-BMP NASM AVX2,30,0.293900001
+641,479,307039,kernel_only_prepared,Planar scalar C,1,5.524699998
+641,479,307039,kernel_only_prepared,Planar scalar C,2,5.493799999
+641,479,307039,kernel_only_prepared,Planar scalar C,3,6.728800003
+641,479,307039,kernel_only_prepared,Planar scalar C,4,5.500800002
+641,479,307039,kernel_only_prepared,Planar scalar C,5,5.464999998
+641,479,307039,kernel_only_prepared,Planar scalar C,6,6.502799999
+641,479,307039,kernel_only_prepared,Planar scalar C,7,5.520700000
+641,479,307039,kernel_only_prepared,Planar scalar C,8,5.492100001
+641,479,307039,kernel_only_prepared,Planar scalar C,9,5.522500000
+641,479,307039,kernel_only_prepared,Planar scalar C,10,5.526400000
+641,479,307039,kernel_only_prepared,Planar scalar C,11,5.512600001
+641,479,307039,kernel_only_prepared,Planar scalar C,12,5.751799999
+641,479,307039,kernel_only_prepared,Planar scalar C,13,5.533000000
+641,479,307039,kernel_only_prepared,Planar scalar C,14,5.401399998
+641,479,307039,kernel_only_prepared,Planar scalar C,15,5.326600000
+641,479,307039,kernel_only_prepared,Planar scalar C,16,5.462599998
+641,479,307039,kernel_only_prepared,Planar scalar C,17,5.476100003
+641,479,307039,kernel_only_prepared,Planar scalar C,18,5.653400003
+641,479,307039,kernel_only_prepared,Planar scalar C,19,5.605200000
+641,479,307039,kernel_only_prepared,Planar scalar C,20,5.890299999
+641,479,307039,kernel_only_prepared,Planar scalar C,21,5.890300003
+641,479,307039,kernel_only_prepared,Planar scalar C,22,5.934200002
+641,479,307039,kernel_only_prepared,Planar scalar C,23,5.792699998
+641,479,307039,kernel_only_prepared,Planar scalar C,24,5.512700001
+641,479,307039,kernel_only_prepared,Planar scalar C,25,5.486799997
+641,479,307039,kernel_only_prepared,Planar scalar C,26,6.061399999
+641,479,307039,kernel_only_prepared,Planar scalar C,27,5.523600001
+641,479,307039,kernel_only_prepared,Planar scalar C,28,5.474300000
+641,479,307039,kernel_only_prepared,Planar scalar C,29,5.986400000
+641,479,307039,kernel_only_prepared,Planar scalar C,30,5.497099999
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,1,0.078800000
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,2,0.076900000
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,3,0.078199999
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,4,0.079500001
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,5,0.076600001
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,6,0.107000000
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,7,0.078900001
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,8,0.179199997
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,9,0.139899999
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,10,0.078999998
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,11,0.076900000
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,12,0.084700001
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,13,0.078800000
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,14,0.113599999
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,15,0.120400000
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,16,0.080500002
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,17,0.078800000
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,18,0.088700002
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,19,0.078699999
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,20,0.083100000
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,21,0.078899997
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,22,0.081700000
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,23,0.079699999
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,24,0.078499997
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,25,0.077600002
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,26,0.088700002
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,27,0.078000001
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,28,0.077300003
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,29,0.077100001
+641,479,307039,kernel_only_prepared,Planar NASM AVX2 + tail,30,0.077900000
