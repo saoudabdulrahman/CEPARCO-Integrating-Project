@@ -4,7 +4,56 @@
 
 **Course:** CEPARCO — Integrating Project  
 **Group members:** Abdulrahman, Lim, Lopez, Nicolas  
-**Current milestone:** Week 10 — Mid-Project
+**Current milestone:** Week 13 - Final Project
+
+---
+
+# Final Project Report
+
+## Objective and Background
+
+## Design Methodology
+
+## Implementation Details and Program Architecture
+
+## Testing Methodology and Results
+
+## Benchmark Results and Performance Comparisons
+
+## Analysis 
+
+## Limitations 
+
+## AHA Momenmts / Key Learnings
+
+## Conclusion and Recommendations
+
+## AI-Use Disclosure and Group Contributions
+
+## Screenshots of Program Execution
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+# Mid-Milestone Report
 
 ## Overview
 
@@ -217,3 +266,98 @@ ChatGPT was used to help prepare minor initial C implementation examples, automa
 - [Original video pitch](https://drive.google.com/file/d/1lUj4cKhRb9e4dU-IyHioNdkyP3rqXDsl/view)
 - [Revised video pitch](https://drive.google.com/file/d/1oaG3sUWaKnIROWXJ6y1eRCfXm2TA-yw_/view?usp=sharing)
 - [Week 10 demonstration video link](https://drive.google.com/file/d/1PzqQglrg3QWC3D0TMigBhStxQMGcD6Iy/view?usp=sharing)
+
+---
+
+# Project Proposal
+
+## Abstract
+
+Grayscale conversion applies the same weighted calculation to every pixel, making it suitable for data-level parallelism. Direct AVX2 grayscale implementations already exist, but their performance can depend strongly on how input pixels are laid out in memory. The project proposes a controlled comparison of three implementations: a **sequential C** reference, a **planar-float** SIMD kernel working on separated color arrays, and a **direct packed-BMP** SIMD kernel reading interleaved BGR bytes without building full planar-float arrays. All three share one grayscale formula and byte-conversion rule, support uncompressed 24-bit BMPs such as padding, both orientations, widths not divisible by eight, and are measured for both kernel time and complete in-memory processing across several resolutions.
+
+## 1. Description of the Proposed Project
+
+24-bit BMPs store interleaved BGR bytes with row padding. Separating the channels simplifies AVX2 float arithmetic but adds preprocessing time and memory. The project asks whether the simpler arithmetic outweighs those costs.
+
+**Research question:** How does processing data as planar floating-point channels compare with processing 24-bit packed BMP pixels directly, both in AVX2 kernel execution time and complete in-memory grayscale conversion?
+
+**Objectives**
+
+1. Implement a correct sequential C grayscale conversion.
+2. Develop two NASM SIMD kernels (planar-float and direct packed-BMP).
+3. Define consistent byte-level conversion and verification criteria.
+4. Support row padding, image orientation and widths that are not multiples of eight.
+5. Analyze SIMD speedup, data representation and preprocessing overhead across resolutions.
+
+### A. Inputs
+
+- Uncompressed 24-bit Windows BMP (`BI_RGB`). Headers, dimensions, color depth, compression type and pixel-buffer bounds are validated; unsupported formats are rejected.
+- Row stride: `4 * ceil(3W / 4)`. Positive height = bottom-up, negative height = top-down; logical pixel positions are preserved.
+- Resolutions: 640 × 480, 1280 × 720, 1920 × 1080, 3840 × 2160.
+- Small test widths 1, 7, 8, 9, 13, 17 (padding, memory boundaries, leftover pixels) and color patterns (red, green, blue, black, white, gray gradients).
+
+### B. Proposed Process
+
+- Formula: `Y = 0.299R + 0.587G + 0.114B`, single-precision in the same calculation order in all implementations.
+- The result is clamped to 0–255 and **rounded to nearest, ties to even** (no truncation), then written to the B, G and R output channels.
+- The BMP is read into memory once. Sequential C works on BGR directly; planar-float first separates channels into float arrays; direct packed-BMP computes from the interleaved bytes without full channel arrays. Both SIMD versions process complete 8-pixel groups and handle leftover pixels separately.
+
+**i. Processes parallelized with SIMD.** The per-pixel grayscale calculation. Planar-float loads eight 32-bit floats per channel into 256-bit YMM registers; direct packed-BMP extracts and rearranges the color components itself, avoiding the preprocessing but needing extra shuffle instructions.
+
+**ii. Existing implementations and related work.** OpenCV (`cvtColor`) and the Simd Library (SSE/AVX/AVX2) already provide optimized grayscale conversion. This project does **not** claim a new algorithm. Its contribution is a reproducible comparison of how data layout, preprocessing and SIMD execution affect performance. Both kernels are written by hand in NASM.
+
+**iii. Plan for parallelizing.**
+
+1. C BMP reader/writer with validation.
+2. Sequential C implementation, checked against hand-calculated pixels.
+3. Planar channel extraction and NASM YMM kernel.
+4. Separate direct packed-BMP NASM kernel with no full planar arrays.
+5. Boundary handling for widths not divisible by eight; check both orientations.
+6. Compare outputs and measure performance across resolutions.
+
+**Correctness protocol.** Exact byte-for-byte equality between sequential C and both SIMD outputs, recording mismatch count, mismatch percentage and maximum byte difference. Differences of up to one level, if any, are recorded separately and are not counted as exact matches. Padding bytes are excluded from the pixel comparison.
+
+**Performance protocol.**
+
+- Two categories: **kernel-only** time and **complete in-memory** time. Kernel-only times are not treated as equivalent across different layouts.
+- Complete in-memory time starts from the packed BMP pixel data and ends with the final grayscale buffer, including extraction, conversion and output preparation. Disk I/O is excluded.
+- Same inputs, optimized x64 Release build, at least 30 measured runs after warm-up; report mean, median and speedup = `Sequential C time / SIMD time`. Compiler settings and possible auto-vectorization of the C reference are documented.
+
+**iv. Processes that will not be parallelized.** BMP file access, header validation, memory allocation, test orchestration and reporting stay in C. Planar channel extraction may run in sequential C, but its time is always included in the complete planar measurement. Row traversal and remainder handling for the packed path may use scalar C or NASM.
+
+### C. Outputs
+
+1. Grayscale BMPs with correct orientation.
+2. Three working implementations: sequential C, planar-float AVX2, direct packed-BMP AVX2.
+3. Correctness tables (match status, mismatch count and percentage, maximum difference).
+4. Kernel-only and complete in-memory time tables with mean, median and speedup.
+5. Performance graphs and an analysis of conversion overhead, memory access, SIMD execution and boundary handling.
+
+## 2. Target Implementation Platform
+
+| Component | Platform |
+|---|---|
+| Languages | C (reference, BMP I/O, benchmarking); x86-64 NASM (SIMD kernels) |
+| Parallelism | CPU SIMD: 256-bit YMM registers, AVX/AVX2 |
+| Environment | Microsoft Visual Studio, 64-bit Windows, optimized x64 release build |
+| Processor | x86-64 CPU with AVX2 |
+| Input / output | 24-bit uncompressed Windows BMP (`BI_RGB`) |
+| Data layouts | Planar single-precision channels; direct packed BGR scanlines |
+| Version control | GitHub |
+
+The benchmarking environment (processor, compiler configuration, hardware details) is documented for reproducibility.
+
+## 3. Milestones
+
+| Milestone | Plan |
+|---|---|
+| **Week 6: Proposal** | Revised proposal covering the two SIMD data representations, BMP requirements, numeric conversion policy, benchmarking method and related work. |
+| **Week 10: Mid-project update and demo** | Working BMP reader/writer and sequential C conversion, tested with various widths, padding and orientations. Initial planar-float AVX2 implementation and a direct packed-BMP prototype (at least SIMD extraction of BGR values). |
+| **Week 13: Final submission and demo** | Both SIMD kernels complete and verified and integrated into the C program; correctness and performance experiments across resolutions; kernel-only and complete in-memory analysis; all source, tests, results and documentation on GitHub. |
+
+## 4. References
+
+1. OpenCV, "Color Conversions." <https://docs.opencv.org/4.13.0/de/d25/imgproc_color_conversions.html>
+2. Simd Library, "Simd Image Processing Library." <https://github.com/ermig1979/Simd>
+3. Intel, "Intel 64 and IA-32 Architectures Software Developer's Manuals." <https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html>
+4. Microsoft Learn, "BITMAPINFOHEADER structure." <https://learn.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-bitmapinfoheader>
