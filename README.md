@@ -10,61 +10,261 @@
 
 # Final Project Report
 
-## Background and Objectives
+## I. Introduction
+
+### Background
 
 Grayscale conversion is widely used in photography, document scanning and computer vision, and because it applies the same weighted calculation to every pixel independently, it is well suited to SIMD parallelism. Optimized SIMD routines already exist in libraries such as OpenCV and the Simd Library. Therefore, this study investigates how the memory representation of the input affects SIMD grayscale performance. An uncompressed 24-bit BMP stores pixels as interleaved blue, green and red bytes, with each row padded to a four-byte boundary. Consequently, two AVX2 strategies are examined. First, the planar-float approach separates the channels into single-precision arrays, which simplifies vector arithmetic but adds preprocessing time and temporary memory. Second, the direct packed-BMP approach processes the interleaved bytes directly. As a result, it avoids that overhead, but it needs extra shuffle instructions to separate and reassemble the channels. Both are implemented in NASM and compared against a sequential C reference that uses the same formula and rounding rule, so their outputs can be checked for exact byte-level equality.
 
-This study is guided by the following **research question**:
+This study is guided by the following research question:
 
-How does processing data as planar floating-point channels compare with processing 24-bit packed BMP pixels directly, in both AVX2 kernel execution time and complete in-memory grayscale conversion?
+**How does processing data as planar floating-point channels compare with processing 24-bit packed BMP pixels directly, in both AVX2 kernel execution time and complete in-memory grayscale conversion?**
 
-**Objectives**
+### Project Objectives
 
-1. Implement a correct sequential C grayscale conversion.
-2. Implement two NASM AVX2 kernels (planar-float kernel and a direct packed-BMP kernel) that use the same grayscale formula and rounding rule.
-3. Integrate both kernels into one C program with separate execution modes (`--avx2` and `--packed-avx2`), including handling of row padding, image orientation and leftover pixels.
-4. Verify that all implementations produce identical output through correctness tests covering different resolutions, odd widths and memory boundaries.
-5. Benchmark all implementations under the same conditions, comparing mean and median execution time, timing variability, and speedup and temporary-memory use.
-6. Determine which AVX2 approach gives the better overall performance.
+The general objective is to analyze and compare the performance of sequential and SIMD-based grayscale conversion implementations. The specific objectives are:
 
-## Design Methodology
+1. Implement a Sequential C grayscale converter as the correctness and performance reference.
+2. Implement Planar-Float C and NASM AVX2 grayscale conversion.
+3. Develop a Direct Packed-BMP NASM AVX2 kernel for complete grayscale conversion.
+4. Verify identical grayscale outputs across the implementations for the tested inputs.
+5. Test BMP row padding, orientation, scalar-tail handling, and packed-memory boundaries.
+6. Measure execution time and speedup using repeated benchmark trials.
+7. Evaluate additional temporary-memory requirements.
+8. Determine which implementation performs most efficiently under the documented experimental conditions.
 
-## Implementation Details and Program Architecture
+## II. System Design and Implementation
 
-## Testing Methodology and Results
+### Architecture
 
-## Benchmark Results and Performance Comparisons
+The program is a Windows x64 command-line application. Its processing pipeline consists of the following stages:
 
-## Analysis 
+1. Read the BMP file and validate its metadata.
+2. Determine the image width, height, row stride, and pixel-data location.
+3. Execute the selected grayscale implementation.
+4. Generate a complete 24-bit grayscale BGR output.
+5. Save the output BMP file.
 
-## Limitations 
+>TODO : add fig 1 from final rep
 
-## AHA Moments / Key Learnings
+### Grayscale Formula
 
-## Conclusion and Recommendations
+```text
+Y = ((0.299f × R) + (0.587f × G)) + (0.114f × B)
+```
 
-## AI-Use Disclosure and Group Contributions
+All implementations use single-precision arithmetic in this order, clamp the result to 0 to 255, round to nearest with ties-to-even, and write the value to all three output channels. Sequential C is the reference for byte-for-byte comparison.
+
+### Implementations
+
+**Sequential C** processes the image pixel by pixel with no intermediate channel arrays.
+
+**Planar-Float C** copies the BGR data into three float arrays (one per channel) and computes grayscale from them, which costs extra memory and a full-image pass.
+
+**Planar-Float NASM AVX2** computes grayscale on the float arrays eight pixels at a time in 256-bit YMM registers. Its stages are:
+
+1. Extract the B, G, and R channels into floating-point arrays.
+2. Load eight corresponding values from each channel.
+3. Perform the weighted grayscale calculation using SIMD instructions.
+4. Convert the results into grayscale output bytes.
+5. Handle remaining pixels and assemble the final packed BGR output.
+
+**Direct Packed-BMP NASM AVX2** (`src/packed_gray.asm`) was the main final-milestone work. It processes the original interleaved data in groups of eight pixels (exactly 24 bytes) with no full-image channel arrays:
+
+1. Safely load the 24-byte group of packed BGR pixels.
+2. Extract the corresponding color-channel values using SIMD operations.
+3. Convert the channel values for the weighted grayscale computation.
+4. Calculate the eight grayscale intensities.
+5. Apply the required rounding and conversion rules.
+6. Repack and write exactly 24 grayscale output bytes.
+
+Leftover pixels that are widths not divisible by eight are handled by scalar code. The C wrapper `grayscale_packed_avx2()` in `src/grayscale.c` handles row boundaries, BMP padding and orientation.
+
+>TODO : add fig 2 from final rep
+
+### Project Structure
+
+```text
+src/
+  main.c                  Command-line interface and execution modes
+  bmp.c                   BMP reading, validation, and writing
+  grayscale.h             Shared definitions and function declarations
+  grayscale.c             Sequential C, planar C, and AVX2 integration (incl. packed wrapper and scalar tail)
+  benchmark.c             Timing and temporary-memory measurements
+  packed_check.c          Packed extraction and guarded-boundary checks
+  planar_avx2.asm         Eight-pixel planar-float grayscale kernel
+  packed_extract.asm      Packed-BGR channel extraction (Week 10 prototype)
+  packed_gray.asm         Direct packed-BMP AVX2 grayscale kernel
+
+tests/
+  test_grayscale.py       BMP and sequential conversion tests
+  test_planar.py          Planar C correctness tests
+  test_avx2.py            Planar NASM AVX2 correctness tests
+  test_benchmark.py       Benchmark interface and reporting tests
+  test_extract.py         Packed extraction and boundary tests
+  test_packed_gray.py     Direct packed-BMP AVX2 correctness tests
+  create_bench_inputs.py  Generate benchmark BMP inputs
+  collect_benchmarks.py   Collect benchmark summary and sample CSVs
+
+results/                  Benchmark CSVs, environment notes and test logs
+screenshots/              Figures and execution screenshots
+build.bat                 Build for Windows x64
+test_all.bat              Run all automated test suites
+TESTING_GUIDE.md          Detailed setup, testing, and troubleshooting
+```
+
+## III. Design Methodology
+
+1. **Baseline:** BMP I/O and Sequential C conversion set the reference behavior for formats, padding and orientation.
+2. **Initial SIMD:** Planar-Float NASM AVX2 was verified against Sequential C. By Week 10 a packed-BGR extraction prototype could extract channels from eight pixels but did not yet compute grayscale.
+3. **Final kernel:** The prototype was extended into the complete Direct Packed-BMP kernel (extraction, grayscale, rounding, packed output) and added as the `--packed-avx2` mode.
+4. **Integration:** The wrapper, build script, extended tests and benchmarks were updated, with attention to safe memory access, padding, and widths that do not align with SIMD groups.
+5. **Verification-driven:** Outputs were compared with Sequential C and boundary behavior checked before any timing was taken.
+
+## IV. Testing and Verification
+
+### Automated Correctness Testing
+
+Run all suites with `test_all.bat`. The final run reported:
+
+| Test category | Passing cases |
+|---|---:|
+| BMP input/output validation | 14 |
+| Planar-Float C comparison | 44 |
+| Planar NASM AVX2 comparison | 90 |
+| Packed extraction | 78 |
+| Direct Packed-BMP AVX2 comparison | 140 |
+| **Total** | **366** |
+
+The benchmark test suite also passed its interface, timing, equality, and memory-reporting checks.
+
+```text
+PASS: 14 BMP test cases
+PASS: 44 planar-float C cases
+PASS: 90 NASM planar AVX2 cases
+PASS: benchmark CLI and measurements
+PASS: 78 packed extraction cases
+PASS: 140 direct packed-BMP AVX2 cases
+All test suites passed.
+```
+
+### Output and Boundary Verification
+
+Optimized outputs are compared byte for byte against Sequential C. As a manual check on the 641 × 479 image, binary comparison showed no differences for either Planar AVX2 or Direct Packed-BMP AVX2. The tests cover scanline padding, positive and negative heights, widths not divisible by eight, channel edge values and SIMD block boundaries.
+
+>TODO : add fig 4 from final rep
+
+### Guarded-Memory Testing
+
+A guarded-page test verified that the packed kernel's 24-byte loads and stores stay inside the intended regions at the tested boundaries. Passing the tests does not establish formal memory safety for all inputs.
+
+>TODO : add fig 5 from final rep
+
+## V. Experimental Setup and Benchmarking
+
+### Environment
+
+| Component | Configuration |
+|---|---|
+| Processor | AMD Ryzen 7 8845HS |
+| Integrated graphics | AMD Radeon 780M |
+| Operating system | Windows 11 Home Single Language, x64 |
+| Operating system build | 26200.9974 |
+| Reported physical memory | 13.75 GB |
+| Compiler | Microsoft Visual C++ 19.44.35229 |
+| Assembler | NASM 3.02 |
+| Compiler settings | `/O2 /fp:precise /Qvec-report:2` |
+| Power plan | Balanced |
+
+### Benchmark Inputs
+
+| Resolution | Pixel count |
+|---|---:|
+| 640 × 480 | 307,200 |
+| 1280 × 720 | 921,600 |
+| 1920 × 1080 | 2,073,600 |
+| 3840 × 2160 | 8,294,400 |
+| 641 × 479 | 307,039 |
+
+The odd-width 641 × 479 image exercises non-vector-aligned widths and row padding.
+
+### Procedure and Metrics
+
+The final merged version was benchmarked with 5 warm-up runs and 30 measured runs per configuration. The **primary measurement is complete in-memory conversion**: packed BMP pixel data in, complete grayscale BGR output out, including copying, channel extraction, temporary allocations, computation and output preparation. Disk I/O is excluded. A separate **kernel-only** measurement times the planar kernel on prepared float channels and is reported separately because it excludes preprocessing and packing.
+
+Reported metrics are mean, median, standard deviation, minimum and maximum time, speedup, and temporary memory, where `Speedup = Mean baseline time / Mean optimized time`.
+
+## VI. Results and Performance Analysis
+
+### Complete In-Memory Conversion Time
+
+| Resolution | Sequential C (ms) | Planar AVX2 (ms) | Packed AVX2 (ms) |
+|---|---:|---:|---:|
+| 640 × 480 | 6.647 | 2.794 | 0.258 |
+| 1280 × 720 | 20.117 | 7.547 | 0.969 |
+| 1920 × 1080 | 47.663 | 13.630 | 1.688 |
+| 3840 × 2160 | 191.023 | 68.226 | 8.651 |
+| 641 × 479 | 6.874 | 2.188 | 0.261 |
+
+*Means of 30 measured executions per configuration.*
+
+>TODO : add fig 6 from final rep
+
+### Speedup
+
+| Resolution | Packed vs Sequential C | Packed vs Planar AVX2 |
+|---|---:|---:|
+| 640 × 480 | 25.77× | 10.83× |
+| 1280 × 720 | 20.77× | 7.79× |
+| 1920 × 1080 | 28.23× | 8.07× |
+| 3840 × 2160 | 22.08× | 7.89× |
+| 641 × 479 | 26.32× | 8.38× |
+
+Direct Packed-BMP AVX2 was the fastest at every resolution. Planar-Float AVX2 outperformed Sequential C but remained slower than the packed version. These results apply only to the tested implementations and hardware using the given inputs and do not represent a universal SIMD speedup.
+
+### Temporary Memory
+
+| Implementation | Additional bytes per pixel |
+|---|---:|
+| Sequential C | 0 |
+| Planar-Float C | 12 |
+| Planar-Float NASM AVX2 | 13 |
+| Direct Packed-BMP NASM AVX2 | 0 |
+
+With N image pixels, Planar-Float C needs about 12N bytes (three float arrays) and Planar-Float AVX2 about 13N (plus a gray staging buffer). At 3840 × 2160 that is about 107.83 MB for Planar-Float AVX2 versus none for the packed version. Common BMP input/output buffers are excluded.
+
+### Interpretation
+
+The planar path must convert interleaved data into float arrays and then repack the grayscale bytes, adding memory allocation and memory traffic. The packed path avoids these stages, which likely explains its lower times. However, the benchmark does not isolate each factor and profiling would be needed to determine their individual impact. Timing varies with CPU frequency and OS scheduling as well as background load, so 30 runs per configuration were collected. The ordering of the implementations remained consistent across resolutions, but exact speedups apply only to the recorded environment. Kernel-only and complete-conversion results measure different aspects of performance and are not compared directly. The analysis focuses on complete-conversion results.
+
+## VII. Challenges, Limitations, and AHA Moments
+
+### AHA Moments / Key Learnings
+
+1. **Kernel speed is not overall speed.** Fast vector arithmetic did not make the planar pipeline fast; extraction, allocation and repacking still dominated.
+2. **Data layout matters.** Planar arrays simplify the math but cost memory and passes; direct packed processing is harder to write but avoids intermediate storage.
+3. **SIMD memory access must be exact.** Eight 24-bit pixels are 24 bytes, not 32, so a careless full-width load could read out of bounds. Bounded loads and guarded-page tests addressed this.
+4. **Numerical consistency is required.** Byte-for-byte equality needed the same evaluation order and rounding in C and assembly.
+
+### Limitations
+
+1. Only uncompressed 24-bit BMP images are supported.
+2. Measurements come mainly from one AVX2-capable Windows x64 laptop; other CPUs, memory systems, operating systems and compilers may differ.
+3. Benchmark inputs were generated test images, not a variety of real photographs.
+4. The causes of the speed difference were not isolated; profiling is needed.
+5. The tests cover the exercised cases and do not prove the absence of all defects.
+
+## VIII. Conclusion and Recommendations
+
+The Direct Packed-BMP NASM AVX2 kernel was completed, integrated and tested. The final implementation passed 366 correctness cases and the guarded-memory test. Its output also matched Sequential C byte for byte across the tested inputs. It achieved the lowest mean complete-conversion time at all five resolutions without requiring full-image intermediate arrays. These results highlight how reducing data-preparation overhead and intermediate memory usage can be just as important as optimizing the arithmetic kernel. Future work includes testing additional AVX2 processors and supporting more image formats as well as conducting detailed profiling and exploring other SIMD optimizations.
+
+## IX. AI-Use Disclosure and Group Contributions
+
+ChatGPT was used for debugging guidance, test design, benchmarking-script development, and technical explanations. The group reviewed the suggestions, integrated the relevant code, ran the program on the documented Windows x64 environment, and performed its own correctness and benchmark verification.
 
 ## Screenshots of Program Execution
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+>TODO: to add screensjhots
 
 ---
 
@@ -374,5 +574,5 @@ The benchmarking environment (processor, compiler configuration, hardware detail
 
 1. OpenCV, "Color Conversions." <https://docs.opencv.org/4.13.0/de/d25/imgproc_color_conversions.html>
 2. Simd Library, "Simd Image Processing Library." <https://github.com/ermig1979/Simd>
-3. Intel, "Intel 64 and IA-32 Architectures Software Developer's Manuals." <https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html>
+3. Intel Corporation, "Intel 64 and IA-32 Architectures Software Developer's Manuals." <https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html>
 4. Microsoft Learn, "BITMAPINFOHEADER structure." <https://learn.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-bitmapinfoheader>
