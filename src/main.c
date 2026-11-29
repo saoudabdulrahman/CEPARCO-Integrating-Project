@@ -15,6 +15,8 @@ int main(int argc, char *argv[])
 
     if (argc == 2 && strcmp(argv[1], "--extract-guard") == 0)
         return packed_extract_guard_test() ? 0 : 1;
+    if (argc == 2 && strcmp(argv[1], "--packed-guard") == 0)
+        return packed_gray_guard_test() ? 0 : 1;
     if (argc == 3 && strcmp(argv[1], "--extract-check") == 0)
         return packed_extract_check(argv[2]) ? 0 : 1;
 
@@ -55,6 +57,7 @@ int main(int argc, char *argv[])
         printf("   or: grayscale --bench input.bmp [runs: 30..200]\n");
         printf("   or: grayscale --extract-check input.bmp\n");
         printf("   or: grayscale --extract-guard\n");
+        printf("   or: grayscale --packed-guard\n");
         return 1;
     }
     if (strcmp(input_name, output_name) == 0) {

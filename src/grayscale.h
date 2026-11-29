@@ -27,6 +27,7 @@ void planar_avx2_byte_kernel(const float *red, const float *green,
 int benchmark_bmp(const char *filename, int runs);
 int packed_extract_check(const char *filename);
 int packed_extract_guard_test(void);
+int packed_gray_guard_test(void);
 
 /* NASM entry points. */
 void planar_avx2_kernel(const float *red, const float *green,

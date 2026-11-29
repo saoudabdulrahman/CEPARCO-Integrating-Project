@@ -15,4 +15,6 @@ python tests\test_benchmark.py grayscale.exe
 if errorlevel 1 exit /b 1
 python tests\test_extract.py grayscale.exe
 if errorlevel 1 exit /b 1
-echo All Week 10 test suites passed.
+python tests\test_packed_gray.py grayscale.exe
+if errorlevel 1 exit /b 1
+echo All test suites passed.
