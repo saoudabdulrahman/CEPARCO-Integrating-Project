@@ -10,7 +10,7 @@
 
 # Final Project Report
 
-## Objectives and Background
+## Background and Objectives
 
 Grayscale conversion is widely used in photography, document scanning and computer vision, and because it applies the same weighted calculation to every pixel independently, it is well suited to SIMD parallelism. Optimized SIMD routines already exist in libraries such as OpenCV and the Simd Library. Therefore, this study investigates how the memory representation of the input affects SIMD grayscale performance. An uncompressed 24-bit BMP stores pixels as interleaved blue, green and red bytes, with each row padded to a four-byte boundary. Consequently, two AVX2 strategies are examined. First, the planar-float approach separates the channels into single-precision arrays, which simplifies vector arithmetic but adds preprocessing time and temporary memory. Second, the direct packed-BMP approach processes the interleaved bytes directly. As a result, it avoids that overhead, but it needs extra shuffle instructions to separate and reassemble the channels. Both are implemented in NASM and compared against a sequential C reference that uses the same formula and rounding rule, so their outputs can be checked for exact byte-level equality.
 
