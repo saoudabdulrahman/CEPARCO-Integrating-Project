@@ -45,7 +45,7 @@ The program is a Windows x64 command-line application. Its processing pipeline c
 4. Generate a complete 24-bit grayscale BGR output.
 5. Save the output BMP file.
 
->TODO : add fig 1 from final rep
+<img width="550" height="555" alt="image" src="https://github.com/user-attachments/assets/8f0fa7b1-136a-46ae-96c0-48e005bbbdfd" />
 
 ### Grayscale Formula
 
@@ -80,7 +80,7 @@ All implementations use single-precision arithmetic in this order, clamp the res
 
 Leftover pixels that are widths not divisible by eight are handled by scalar code. The C wrapper `grayscale_packed_avx2()` in `src/grayscale.c` handles row boundaries, BMP padding and orientation.
 
->TODO : add fig 2 from final rep
+<img width="586" height="586" alt="image" src="https://github.com/user-attachments/assets/26c782f4-7a82-40f9-8e07-055239acd57b" />
 
 ### Project Structure
 
@@ -152,13 +152,13 @@ All test suites passed.
 
 Optimized outputs are compared byte for byte against Sequential C. As a manual check on the 641 × 479 image, binary comparison showed no differences for either Planar AVX2 or Direct Packed-BMP AVX2. The tests cover scanline padding, positive and negative heights, widths not divisible by eight, channel edge values and SIMD block boundaries.
 
->TODO : add fig 4 from final rep
+<img width="760" height="439" alt="image" src="https://github.com/user-attachments/assets/823ad13b-4a86-4d99-acc8-a6b0bc368b34" />
 
 ### Guarded-Memory Testing
 
 A guarded-page test verified that the packed kernel's 24-byte loads and stores stay inside the intended regions at the tested boundaries. Passing the tests does not establish formal memory safety for all inputs.
 
->TODO : add fig 5 from final rep
+<img width="721" height="73" alt="image" src="https://github.com/user-attachments/assets/00851f11-be60-468d-ab3f-430d93411ea1" />
 
 ## V. Experimental Setup and Benchmarking
 
@@ -208,7 +208,7 @@ Reported metrics are mean, median, standard deviation, minimum and maximum time,
 
 *Means of 30 measured executions per configuration.*
 
->TODO : add fig 6 from final rep
+<img width="710" height="284" alt="image" src="https://github.com/user-attachments/assets/c06f54c3-4e28-4100-8daa-b7d0652f4b8e" />
 
 ### Speedup
 
@@ -264,7 +264,11 @@ ChatGPT was used for debugging guidance, test design, benchmarking-script develo
 
 ## Screenshots of Program Execution
 
->TODO: to add screensjhots
+<img width="722" height="637" alt="image" src="https://github.com/user-attachments/assets/34645158-b026-4dc3-9f07-824aeef71d95" />
+<img width="718" height="104" alt="image" src="https://github.com/user-attachments/assets/65b1cf63-a699-4dd8-a9f2-a91c0062d75e" />
+<img width="719" height="38" alt="image" src="https://github.com/user-attachments/assets/6ae4c52b-3a16-4e64-a94e-920bebca1c5f" />
+<img width="647" height="375" alt="image" src="https://github.com/user-attachments/assets/dd736c51-c9a4-49cd-9a8a-a33e760071d3" />
+<img width="713" height="247" alt="image" src="https://github.com/user-attachments/assets/59089c01-c47e-414f-8f80-8e42b8ff7cc1" />
 
 ---
 
